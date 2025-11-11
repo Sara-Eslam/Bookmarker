@@ -1,0 +1,134 @@
+:root{
+--pacefico:"Pacifico", cursive;
+--right:"Righteous", sans-serif;
+--pt:"PT Sans Caption", sans-serif;
+--briefsans: "Bree Serif", serif;
+}
+::selection{
+    background-color: #FEC260;
+}
+body{
+    background-color: #F7ECDE;
+}
+h1{
+    font-family: var(--pacefico);
+    font-weight: 500;
+    font-size: 50px;
+    color:#352E28;
+}
+h1::before{
+    content: "";
+    position: absolute;
+    bottom:0%;
+    left: 40%;
+    height: 40%;
+    width: 20%;
+    z-index: -1;
+    background-color: #FEC260;
+    transition:all .5s ease;
+}
+h1:hover::before{
+    height:70% ;
+}
+div.sec-body {
+    border-top: 2px dotted black;
+    border-bottom: 2px dotted black;
+    padding-block: 30px;
+
+}
+h2 {
+    background-image: linear-gradient(to right,#2e7d32 0%,#4CAF50 25%,#B4A03B 75%,#d4b857 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 18px;
+    font-family: var(--right);
+}
+h2::selection{
+    background-color: #FEC260;
+    color:#212529;
+}
+.form-control:focus {
+    color: #212529;
+    border-color: #D99C39;
+    box-shadow: 0 0 0 0.25rem #fec26055;
+}
+.sub-btn{
+    background-color:#df9e36;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding-block: 5px;
+    padding-inline: 10px;
+    width: 150px;
+    font-family: var(--pt);
+    transition: .5;
+    font-size: 18px;
+    font-weight: 500;
+}
+.sub-btn:hover{
+    background-color: #c27700!important;
+    color: white !important;
+}
+th{
+    color: #212529 !important;
+    font-family: var(--pt);
+}
+.v-btn{
+    background-color: #9EB23B;
+    font-family: var(--pt);
+}
+.d-btn{
+    background-color:  #D1512D;
+    font-family: var(--pt);
+}
+.v-btn:hover{
+    background-color: #748a06;
+}
+.d-btn:hover{
+    background-color:  #c03009;
+}
+.spans span{
+    width: 20px;
+    height: 20px;
+}
+.span1{
+    background-color: #F15F5D;
+}
+.span2{
+    background-color: #FEBE2E;
+}
+.span3{
+    background-color: #4DB748;
+}
+#messageBox {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 500px;
+    padding: 30px;
+    z-index: 10;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+}
+#messageBox .main-p{
+    font-family: var(--briefsans);
+    font-weight: 400;
+    font-size: 21px;
+    color: rgb(53, 46, 40);
+}
+#messageBox p:not(.main-p){
+    font-family: var(--pt);
+    font-weight: 400;
+    font-size: 18px;
+    color:rgb(33, 37, 41);
+}
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 9;
+}

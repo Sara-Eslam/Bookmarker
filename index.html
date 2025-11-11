@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookMark</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Righteous&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bree+Serif&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class=" container mt-5 pt-3">
+        <div class="row">
+            <h1 class="m-auto text-center position-relative">Bookmarker</h1>
+            <div class="sec-body mt-5">
+                <h2 class="m-auto text-center fs-4"> <i class="fa-solid fa-bookmark"></i> Bookmark your favorite sites <i class="fa-solid fa-bookmark"></i>
+                </h2>
+                <div class="mt-4">
+                    <label for="name" class="form-label fw-bold"><i class="fa-solid fa-book-bookmark"></i> Site Name</label>
+                    <input type="text" class="form-control" id="name" placeholder="Bookmark Name" oninput="validateInputs(regex.nameReg,this)">
+                </div>
+                <div class="mt-4">
+                    <label for="url" class="form-label fw-bold"><i class="fa-solid fa-link"></i> Site URL</label>
+                    <input type="text" class="form-control" id="url" placeholder="Website URL" oninput="validateInputs(regex.urlReg,this)">
+                </div>
+                <div class=" d-flex justify-content-center mt-4">
+                    <button class="btn sub-btn" onclick="addWebsite()">Submit</button>
+                </div>
+            </div>
+            <div class="websites">
+                <table class="table mt-4 text-center">
+                    <thead>
+                        <tr>
+                            <th>Index</th>
+                            <th>Website Name</th>
+                            <th>Visit</th>
+                            <th>Delete</th>
+                        </tr>
+                    </thead>
+                    <tbody id="siteList">
+                        
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div id="messageBox" class="message-box mx-auto bg-white rounded-3 d-none">
+    <header class="w-100 d-flex justify-content-between align-items-center">
+        <div class="spans d-flex gap-1">
+            <span class="rounded-circle span1"></span>
+            <span class="rounded-circle span2"></span>
+            <span class="rounded-circle span3"></span>
+        </div>
+        <button id="closeBtn" class="btn border-0" onclick="hideValidMessage()">
+            <i class="fa-solid fa-xmark close fs-2"></i>
+        </button>
+    </header>
+
+    <p class="main-p mt-3  ">
+        Site Name or URL is not valid. Please follow the rules below:
+    </p>
+    <p><i class="fa-regular fa-circle-right text-danger"></i> Site name must contain at least 3 characters</p>
+    <p><i class="fa-regular fa-circle-right text-danger"></i> Site URL must be a valid one</p>
+</div>
+
+<div id="overlay" class=" overlay d-none"></div>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+</html>
